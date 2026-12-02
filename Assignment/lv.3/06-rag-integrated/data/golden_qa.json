@@ -1,0 +1,30 @@
+[
+  {
+    "question_type": "exact_keyword",
+    "question": "모델코드 16ZD90SP-KR0193 노트북의 정확한 무게, GPU, RAM 용량과 가격을 알려줘",
+    "ground_truth": "LG전자 그램 프로 16 16ZD90SP-KR0193의 무게는 1.19kg, GPU는 RTX4070 8GB, RAM은 64GB이며 가격은 1,500,000원이다.",
+    "relevant_product_ids": [
+      "SKU-0193-16ZD90SP"
+    ],
+    "id": "QA-001"
+  },
+  {
+    "question_type": "single_hop",
+    "question": "모델코드 27UQ850V-KR0002 모니터의 화면 크기와 해상도, KVM 스위치 지원 여부와 가격을 알려줘",
+    "ground_truth": "27UQ850V-KR0002는 LG전자 울트라파인 4K UHD 모니터로 27인치 4K 화면과 KVM 스위치를 지원하며 가격은 460,000원이다.",
+    "relevant_product_ids": [
+      "SKU-0002-27UQ850V"
+    ],
+    "id": "QA-002"
+  },
+  {
+    "question_type": "multi_hop",
+    "question": "27UQ850V-KR0002 모니터와 TS4-US-AMZ-KR0008 도킹스테이션의 가격을 각각 알려주고 합계를 계산해줘. 두 제품을 합쳐 90만원 이하인지도 알려줘.",
+    "ground_truth": "27UQ850V-KR0002 모니터는 460,000원, TS4-US-AMZ-KR0008 도킹스테이션은 429,000원이다. 합계는 889,000원으로 900,000원 이하이다.",
+    "relevant_product_ids": [
+      "SKU-0002-27UQ850V",
+      "SKU-0008-TS4-US-AMZ"
+    ],
+    "id": "QA-003"
+  }
+]

@@ -6,6 +6,7 @@
 |---|---|---|
 | LV.1 | Python 기초 · 머신러닝 · 프론트엔드 기초 · 3분 브리프 | [LV.1 과제 목록](lv.1/README.md) |
 | LV.2 | 데이터베이스 · 프론트엔드 · TypeScript · React/Next.js · 백엔드 API | [LV.2 과제 목록](lv.2/README.md) |
+| LV.3 | RAG 통합 시스템 · 정량 평가 | [LV.3 과제 목록](lv.3/README.md) |
 
 ## 폴더 구조
 
@@ -18,13 +19,16 @@ Assignment/
 │   ├── 02-machine-learning/
 │   ├── 03-frontend/
 │   └── 04-three-minute-brief/
-└── lv.2/
+├── lv.2/
+│   ├── README.md
+│   ├── 01-database/
+│   ├── 02-frontend/
+│   ├── 03-typescript/
+│   ├── 04-react-nextjs/
+│   └── 05-backend-api/
+└── lv.3/
     ├── README.md
-    ├── 01-database/
-    ├── 02-frontend/
-    ├── 03-typescript/
-    ├── 04-react-nextjs/
-    └── 05-backend-api/
+    └── 06-rag-integrated/
 ```
 
 ## 빠른 찾기
@@ -43,5 +47,9 @@ Assignment/
 - [03 TypeScript](lv.2/03-typescript/README.md)
 - [04 React·Next.js — 회원 Todo](lv.2/04-react-nextjs/README.md)
 - [05 백엔드 아키텍처·API 설계](lv.2/05-backend-api/README.md)
+
+### LV.3
+
+- [RAG 통합 시스템 — 규정 챗봇·상품 추천·정량 평가](lv.3/06-rag-integrated/README.md)
 
 [저장소 홈](../README.md)
