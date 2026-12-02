@@ -21,7 +21,6 @@
 ## Versioning
 
 - `v1.0.0`: 평가와 시연이 가능한 첫 기준본
-- `v1.1.0`: Daytona 독립 실행과 서버 계산 시연 기록
 - `v1.2.0`: Research 탭, 출처·한계 명세와 그래프 상호작용 추가
 - 기능이나 데이터 계약이 달라지면 CHANGELOG에 범위와 검증 결과를 먼저 기록합니다.
 - 데모 fixture, 로컬 검증, 실제 외부 연동을 구분해 기록합니다.
@@ -38,13 +37,11 @@ Project/
 │  └─ version_test_C/  # ONEPIECE C안
 ├─ project2/
 │  ├─ README.md
-│  └─ docs/       # 명세·설계·참고 자료 및 PDF
+│  └─ docs/       # 명세·설계·참고 자료
 └─ Ordo-AI/
-   ├─ .gitignore
    ├─ README.md
    ├─ CHANGELOG.md
    ├─ app/        # 공개 정적 웹 애플리케이션
-   ├─ daytona/    # Daytona 실행·시연 구성
-   ├─ docs/       # 릴리스·Research 명세 및 공개 증거
-   └─ tools/      # 로컬 실행·검증 도구
+   ├─ docs/       # 릴리스·Research 명세와 시연 자료
+   └─ tools/      # 정적 앱 실행 도구
 ```
