@@ -8,7 +8,7 @@
 
 **Version 1.2.0 · 2026-09-29 · Research tab**
 
-[DEV Demo](https://ordo-ai-decision-os-jihyu.jihyunkims495.chatgpt.site/#entry) · [최종 3분 영상](./docs/video/Ordo-AI_DEV-Demo_3MIN_FINAL_v4.mp4) · [최종 릴리스 기록](./docs/FINAL_RELEASE.md) · [리서치 탭 명세](./docs/RESEARCH.md)
+[DEV Demo](https://ordo-ai-decision-os-jihyu.jihyunkims495.chatgpt.site/#entry) · [최종 3분 영상](#시연-영상) · [최종 릴리스 기록](./docs/FINAL_RELEASE.md) · [리서치 탭 명세](./docs/RESEARCH.md)
 
 
 
@@ -101,11 +101,7 @@ Figma와 Claude는 Today에서 Reports까지 이어지는 주요 Feature별 정�
 
 ![Daytona 서버 계산 결과](./docs/screenshots/08-daytona-server.jpg)
 
-## 최종 시연 영상과 화면
-
-[**최종 3분 MP4 보기 / 다운로드 — v4**](./docs/video/Ordo-AI_DEV-Demo_3MIN_FINAL_v4.mp4)
-
-영상은 메인 탐색, 주요 화면, 주간 판매 수동 시뮬과 최종 발주 흐름을 담은 기존 최종 편집본입니다.GitHub가 미리보기를 제공하지 않으면 영상 파일 페이지에서 다운로드할 수 있습니다.
+## 주요 화면
 
 | 최신 캡처 | 화면 |
 | --- | --- |
@@ -149,3 +145,11 @@ Figma와 Claude는 Today에서 Reports까지 이어지는 주요 Feature별 정�
 ## Research tab · v1.2.0
 
 The public Research tab brings together source-reviewed brand collection observations and clearly labeled Naver DataLab-/GA4-shaped demo fixtures. Charts support point-level hover, keyboard focus and touch selection, and switch between 7-day, 4-week and 12-month sample ranges. The `search` control opens a feature explanation; it does not run a live search. No Naver DataLab or GA4 property is connected, the values are synthetic, and the daily 08:00 research schedule is not active. See [Research specification and source notes](./docs/RESEARCH.md).
+
+## 시연 영상
+
+메인 탐색, 주요 화면, 주간 판매 수동 시뮬레이션과 최종 발주 흐름을 담은 3분 시연 영상입니다.
+
+https://github.com/user-attachments/assets/b60f0d52-128a-4eeb-8a42-5aab21b26043
+
+[**고화질 원본 MP4 보기 / 다운로드 — v4**](./docs/video/Ordo-AI_DEV-Demo_3MIN_FINAL_v4.mp4)
