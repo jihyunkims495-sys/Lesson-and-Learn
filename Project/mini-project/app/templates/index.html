@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Desk — 음성 비즈니스 메일</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+  <script src="{{ url_for('static', path='/app.js') }}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Voice Desk 홈"><span class="brand-mark">v<span>▪</span></span> Voice Desk</a>
+    <span class="mode"><span></span> 콘솔 발송 모드</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">FROM VOICE TO BUSINESS</p><h1>말한 용건을,<br>보낼 수 있는 메일로.</h1></div>
+      <p class="intro-copy">음성 속 요청과 기한을 정리하고,<br>검수와 보완을 거쳐 메일을 완성합니다.</p>
+    </section>
+    <div class="workspace">
+      <section class="input-panel card" aria-labelledby="input-title">
+        <div class="section-label"><span>01 / INPUT</span><span class="tiny">WAV · MP3</span></div>
+        <h2 id="input-title">음성 메모</h2>
+        <form id="mail-form">
+          <label class="upload-zone" for="audio-file">
+            <span class="audio-icon" aria-hidden="true">▂ ▅ █ ▃ ▆ ▂</span>
+            <strong id="file-label">음성 파일을 선택하세요</strong>
+            <span>WAV 또는 MP3 · 최대 10 MB</span>
+            <input id="audio-file" name="audio" type="file" accept=".wav,.mp3,audio/wav,audio/mpeg" required>
+          </label>
+          <audio id="audio-preview" controls hidden></audio>
+          <p class="hint">“김민수님께 이번 주 금요일까지 제안서를 검토해 달라고 메일 보내줘.”</p>
+          <label class="field-label" for="thread-id">실행 ID</label>
+          <div class="id-row"><input id="thread-id" name="thread-id" maxlength="80" pattern="[a-zA-Z0-9_-]{1,80}" required autocomplete="off"><button id="new-thread" class="icon-button" type="button" aria-label="새 실행 ID 만들기">↻</button></div>
+          <p class="field-note">같은 ID로 실행한 메일은 이력에서 이어서 확인할 수 있습니다.</p>
+          <button id="process-button" class="primary" type="submit">메일 만들기 <span aria-hidden="true">↗</span></button>
+          <button id="history-button" class="secondary" type="button">이력 불러오기</button>
+        </form>
+        <div class="flow" aria-label="처리 과정"><span>음성 분석</span><i>→</i><span>주소록</span><i>→</i><span>검수·보완</span><i>→</i><span>완료</span></div>
+        <p id="status" role="status" aria-live="polite">음성 메모를 올려 첫 메일을 만들어 보세요.</p>
+      </section>
+      <section class="result-panel card" aria-labelledby="result-title">
+        <div class="section-label"><span>02 / OUTPUT</span><span id="result-badge" class="badge">READY</span></div>
+        <h2 id="result-title">메일 워크스페이스</h2>
+        <div id="empty-state" class="empty-state"><div class="envelope" aria-hidden="true">✉</div><h3>다음 메일은 목소리로 시작하세요.</h3><p>완성된 초안과 검수 결과가 여기에 표시됩니다.</p></div>
+        <div id="result" hidden>
+          <div class="metrics"><div><span>검수 점수</span><strong id="quality">—</strong></div><div><span>보완 횟수</span><strong id="iterations">—</strong></div><div><span>마감 기한</span><strong id="deadline">—</strong></div></div>
+          <p id="input-mode" class="input-mode"></p>
+          <div class="mail"><div class="mail-meta"><span>받는 사람</span><strong id="recipient"></strong></div><h3 id="subject"></h3><p id="body"></p><div class="mail-footer"><span id="delivery-status"></span><button id="copy-button" class="text-button" type="button">메일 복사 ↗</button></div></div>
+          <section class="correction-panel" aria-labelledby="correction-title">
+            <div class="correction-heading"><h3 id="correction-title">자가 수정 과정</h3><span id="review-count"></span></div>
+            <p id="pattern-summary" class="pattern-summary"></p>
+            <p class="correction-rule">검수 4점 이상이면 완료합니다. 3점 이하면 피드백을 반영해 최대 2회 보완합니다.</p>
+            <div id="node-trace" class="node-trace" aria-label="실제로 실행된 노드 순서"></div>
+            <ol id="reviews" class="reviews"></ol>
+          </section>
+          <details class="detail"><summary id="source-label">음성 전사 원문</summary><p id="transcript" class="transcript"></p></details>
+          <details class="detail"><summary>동기화된 주소록 <span id="contact-count"></span></summary><div class="table-scroll"><table><thead><tr><th scope="col">이름</th><th scope="col">이메일</th></tr></thead><tbody id="contacts"></tbody></table></div><p class="field-note">이메일을 말하지 않은 새 수신자에게는 시연용 example.com 주소를 부여합니다.</p></details>
+          <details id="history-detail" class="detail" hidden><summary>저장된 실행 단계 <span id="snapshot-count"></span></summary><ol id="snapshots" class="snapshots"></ol></details>
+        </div>
+      </section>
+    </div>
+    <footer>Voice Desk <span>음성 분석 · 스스로 검수하는 메일 에이전트</span><a href="/docs">API 문서 ↗</a></footer>
+  </main>
+</body>
+</html>

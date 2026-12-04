@@ -1,0 +1,30 @@
+[project]
+name = "voice-mail-agent"
+version = "0.1.0"
+description = "Audio-in business email agent with bounded self-correction and PostgreSQL history"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi>=0.165,<1", "uvicorn>=0.54,<1", "jinja2>=3.1,<4",
+  "python-multipart>=0.0.20,<1", "pydantic-settings>=2.12,<3",
+  "langchain>=1.5,<2", "langchain-openai>=1.8,<2", "langchain-google-genai>=4,<5",
+  "langgraph>=1.2,<2",
+  "langgraph-checkpoint-postgres>=3.2,<4", "psycopg[binary,pool]>=3.3,<4",
+  "email-validator>=2.3,<3",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "pytest-asyncio>=1.3,<2", "httpx>=0.28,<1", "ruff>=0.14,<1"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["postgres: requires a dedicated local PostgreSQL database", "live: calls OpenAI explicitly"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
